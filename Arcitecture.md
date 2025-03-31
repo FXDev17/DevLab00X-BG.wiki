@@ -295,11 +295,3 @@ graph TD
 - **Success:** Logs a success message: "Terraform changes applied successfully!"  
 - **Failure:** Logs a failure message: "Pipeline failed. Review the logs for details."  
 
-
-## **🔧 Current Focus**  
-```diff
-+ Automating Blue-Green Deployments with:
-! Terraform: Infrastructure provisioning
-! Jenkins: Pipeline orchestration
-! Route 53: Instant traffic switching
-```
